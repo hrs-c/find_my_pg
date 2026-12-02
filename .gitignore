@@ -1,1 +1,47 @@
-node_modules
+# Dependencies & Build outputs
+node_modules/
+dist/
+build/
+out/
+.gradle/
+bin/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*credentials*.json
+*service-account*.json
+
+# Backend confidential config
+backend/src/main/resources/application.properties
+backend/src/main/resources/application-*.properties
+!backend/src/main/resources/application-example.properties
+
+# Database dumps & local scratch files
+*.sql
+*.dump
+*.bak
+*.db
+*.sqlite*
+scratch/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
